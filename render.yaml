@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: doctor-appointment-app
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FIREBASE_SERVICE_ACCOUNT_BASE64
+        sync: false
